@@ -1,0 +1,85 @@
+<!-- 
+============================
+PROMPT DE CRÉATION DE SITE WEB POUR AXEL MERRYL
+============================
+Objectif : Créer un site d’artiste professionnel inspiré du design Figma “SkateboardNFTLandingPage”
+Style : moderne, épuré, dynamique, fond sombre avec accents dorés/blancs, animations subtiles
+Polices : 
+    - Titre / Heading : Rocaleta
+    - Texte / Paragraphes : Montserrat
+
+============================
+STRUCTURE DU SITE
+============================
+
+🏠 Page d’accueil
+-----------------
+- Section Hero :
+    • Grande photo ou vidéo d’Axel Merryl
+    • Titre : “Axel Merryl”
+    • Sous-texte : “Humoriste, Chanteur & Créateur Béninois”
+    • Boutons CTA : “Écouter maintenant” / “Découvrir sa musique”
+    • Fond dégradé noir/or avec effet de lueur
+- Section À propos (résumé biographique) :
+    • Brève présentation (3-4 lignes)
+    • Photo portrait
+    • Bouton “Lire la biographie complète”
+- Section Clip récent :
+    • Intégration vidéo YouTube ou image de couverture + bouton Play
+    • Description courte
+- Section Actualités :
+    • 3 à 4 cartes d’actualités : image + titre + extrait + bouton “Lire plus”
+- Footer :
+    • Liens rapides : Accueil / À-propos / Musique / Contact
+    • Icônes réseaux sociaux : YouTube, Instagram, TikTok, Spotify
+    • Copyright © Axel Merryl 2025
+
+👤 Page À-propos
+-----------------
+- Biographie détaillée : texte complet + photos illustratives
+- Section Blog / Articles : liste d’articles récents
+- Section Qualités / Atouts artistiques : cartes avec icônes (Créativité, Authenticité, Polyvalence, Impact culturel)
+
+🎵 Page Œuvres musicales
+-----------------------
+- Interface de playlist similaire à Spotify
+- Liste de chansons avec : jaquette, titre, durée, bouton Play
+- Lien d’écoute Spotify / Apple Music
+- Section Albums & Singles avec jaquettes et liens
+
+✉️ Page Contact
+----------------
+- Formulaire : Nom, Email, Message
+- Coordonnées (email pro, réseaux)
+- Carte (optionnelle)
+- Boutons vers réseaux sociaux
+
+============================
+PALETTE DE COULEURS
+============================
+- Fond : #0A0A0A (noir profond)
+- Accent : #FFD700 (or)
+- Texte : #FFFFFF (blanc)
+- Secondaire : #CCCCCC (gris clair)
+
+============================
+AUTRES DÉTAILS
+============================
+- Transitions fluides entre sections
+- Animations au scroll (fade-in, slide)
+- Responsive mobile & desktop
+- SEO prêt : balises meta, description, open graph
+- Navigation sticky avec scroll doux
+
+============================
+INSPIRATION VISUELLE
+============================
+- Suivre le style du Figma “SkateboardNFTLandingPage” : hero immersif, sections bien espacées, typographie contrastée
+
+============================
+TECHNOLOGIES SUGGÉRÉES
+============================
+- HTML / CSS / JS
+- Ou React + Tailwind
+- Ou directement dans Figma / Framer avec auto-layout et variants
+-->
