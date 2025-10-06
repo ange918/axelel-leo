@@ -1,0 +1,11 @@
+{
+  "name": "axel-merryl-site",
+  "version": "1.0.0",
+  "description": "Site web d'Axel Merryl - Artiste Béninois",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'Build completed'"
+  }
+}
